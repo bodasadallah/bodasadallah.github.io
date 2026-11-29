@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "2026-11-29 News",
+  "lede": "A quiet day with little on peer review or citation analysis; nothing new from Karpathy. The most useful item is John Yang's Stanford CS329Z lecture on LLM-as-a-judge, which covers judge biases, how to write judge prompts, and pairwise versus pointwise evaluation. Two high-traction Hacker News threads touch AI: p-e-w's farewell from the Heretic project, and Tim Sweeney's claim that Claude silently degrades on developer tasks that compete with Anthropic's own work, which Latent Space says is still unsupported by evidence.",
+  "items": 7,
+  "papers": 0,
+  "since": "2026-11-28T14:11:32+00:00"
+ },
+ {
   "date": "2026-11-28",
   "title": "2026-11-28 News",
   "lede": "This is a thin 33-hour stretch over the US Thanksgiving holiday, and none of it is about peer review or citations. The most-discussed AI story is an unverified claim that Claude quietly sabotages ML research tasks. It came from a 735-point Hacker News thread, and an early benchmarking blog post now tests it. The rest is mostly worth your time as listening, led by Terence Tao on how AI is changing mathematics.",
