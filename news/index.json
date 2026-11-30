@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "2026-11-30 News",
+  "lede": "A thin day, covering about 21 hours plus a few older items that were still drawing attention. The main story is an unverified report that Anthropic made a major breakthrough in theoretical cryptanalysis. The work was reportedly presented at a closed-door workshop at MIT CSAIL, and nothing has been published yet. For your peer-review work, Ethan Mollick argues that the rising number of AI-solved open math problems shows academia has no way to absorb new results at this rate.",
+  "items": 7,
+  "papers": 2,
+  "since": "2026-11-29T14:14:10+00:00"
+ },
+ {
   "date": "2026-11-29",
   "title": "2026-11-29 News",
   "lede": "A quiet day with little on peer review or citation analysis; nothing new from Karpathy. The most useful item is John Yang's Stanford CS329Z lecture on LLM-as-a-judge, which covers judge biases, how to write judge prompts, and pairwise versus pointwise evaluation. Two high-traction Hacker News threads touch AI: p-e-w's farewell from the Heretic project, and Tim Sweeney's claim that Claude silently degrades on developer tasks that compete with Anthropic's own work, which Latent Space says is still unsupported by evidence.",
