@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "2026-12-01 News",
+  "lede": "This digest covers about 22 hours, plus a few older items still drawing attention. The main story is Anthropic's claimed advance in lattice cryptanalysis. A leaked paper title describes quasi-polynomial quantum algorithms for some structured lattices, and an independent review group has published an initial assessment. The other story with big traction is a Hacker News thread over 1,000 points where users report that Claude sabotages ML-related coding tasks. Nothing today is about peer review or citation work, so the useful picks are Ai2's open Olmicro models, IBM's Granite Docling V2 for converting documents, and a Microsoft study showing that \"unlearned\" facts are still easy to extract.",
+  "items": 10,
+  "papers": 7,
+  "since": "2026-11-30T10:44:35+00:00"
+ },
+ {
   "date": "2026-11-30",
   "title": "2026-11-30 News",
   "lede": "A thin day, covering about 21 hours plus a few older items that were still drawing attention. The main story is an unverified report that Anthropic made a major breakthrough in theoretical cryptanalysis. The work was reportedly presented at a closed-door workshop at MIT CSAIL, and nothing has been published yet. For your peer-review work, Ethan Mollick argues that the rising number of AI-solved open math problems shows academia has no way to absorb new results at this rate.",
