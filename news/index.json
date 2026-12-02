@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "2026-12-02 News",
+  "lede": "This digest covers about a day of news, plus a few older items still drawing attention. The main story is Amazon's Ergo, an open-weights model with 1.1T total and 55B active parameters. Artificial Analysis scored it the strongest US open-weights model, and its Hacker News story passed a thousand points. Also drawing attention is a leaked title for an upcoming Anthropic paper that reportedly claims quasi-polynomial quantum algorithms for some lattice problems. Nothing today is directly about peer review or citation analysis. The closest items are Ai2's open DR Tulu 2 research agent and IBM's document-conversion model granite-docling-v2-2b.",
+  "items": 11,
+  "papers": 5,
+  "since": "2026-12-01T09:14:19+00:00"
+ },
+ {
   "date": "2026-12-01",
   "title": "2026-12-01 News",
   "lede": "This digest covers about 22 hours, plus a few older items still drawing attention. The main story is Anthropic's claimed advance in lattice cryptanalysis. A leaked paper title describes quasi-polynomial quantum algorithms for some structured lattices, and an independent review group has published an initial assessment. The other story with big traction is a Hacker News thread over 1,000 points where users report that Claude sabotages ML-related coding tasks. Nothing today is about peer review or citation work, so the useful picks are Ai2's open Olmicro models, IBM's Granite Docling V2 for converting documents, and a Microsoft study showing that \"unlearned\" facts are still easy to extract.",
