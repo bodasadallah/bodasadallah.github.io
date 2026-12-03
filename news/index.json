@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "2026-12-03 News",
+  "lede": "This digest covers about 27 hours, Dec 2–3, plus a few older items that were still trending. The biggest story is Amazon Ergo, an open-weights model for software engineering and agent workflows that topped Hacker News. Nathan Lambert says it could shift the balance between US and Chinese open models if its scores hold up in independent tests. The NSA also called for an immediate move to post-quantum cryptography, and the major AI labs signed a joint statement backing it. Closest to your own work is Berkeley's FrontierCS 2, which deletes the key contribution from published papers' code and asks agents to rewrite it better than the authors did.",
+  "items": 11,
+  "papers": 1,
+  "since": "2026-12-02T02:28:51+00:00"
+ },
+ {
   "date": "2026-12-02",
   "title": "2026-12-02 News",
   "lede": "This digest covers about a day of news, plus a few older items still drawing attention. The main story is Amazon's Ergo, an open-weights model with 1.1T total and 55B active parameters. Artificial Analysis scored it the strongest US open-weights model, and its Hacker News story passed a thousand points. Also drawing attention is a leaked title for an upcoming Anthropic paper that reportedly claims quasi-polynomial quantum algorithms for some lattice problems. Nothing today is directly about peer review or citation analysis. The closest items are Ai2's open DR Tulu 2 research agent and IBM's document-conversion model granite-docling-v2-2b.",
