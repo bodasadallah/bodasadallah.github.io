@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "2026-12-04 News",
+  "lede": "This digest covers about two days, and one story dominates it: the NSA told operators of US national security systems to move to post-quantum cryptography \"immediately\", citing discoveries frontier AI labs disclosed privately, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the call. In open models, Qwen 4 arrived and Amazon released Ergo, an open-weight model that people say could shift the balance between US and Chinese open models. Nothing new on peer review or citation analysis turned up. The closest item is a thread arguing that two prize-winning short stories look AI-written.",
+  "items": 11,
+  "papers": 4,
+  "since": "2026-12-03T04:59:41+00:00"
+ },
+ {
   "date": "2026-12-03",
   "title": "2026-12-03 News",
   "lede": "This digest covers about 27 hours, Dec 2–3, plus a few older items that were still trending. The biggest story is Amazon Ergo, an open-weights model for software engineering and agent workflows that topped Hacker News. Nathan Lambert says it could shift the balance between US and Chinese open models if its scores hold up in independent tests. The NSA also called for an immediate move to post-quantum cryptography, and the major AI labs signed a joint statement backing it. Closest to your own work is Berkeley's FrontierCS 2, which deletes the key contribution from published papers' code and asks agents to rewrite it better than the authors did.",
