@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-05",
+  "title": "2026-12-05 News",
+  "lede": "This digest covers about 33 hours plus a few older items. For your work the main item is the NeurIPS track chairs' write-ups on how the 2026 review process changed. The biggest story elsewhere is the NSA telling US national-security systems to move to post-quantum cryptography immediately, citing cryptography findings that frontier AI labs disclosed privately and have not published. Two Berkeley benchmarks, FantasticML and FrontierCS 2, also report that frontier agents match or beat human state of the art on research tasks built from real papers.",
+  "items": 15,
+  "papers": 0,
+  "since": "2026-12-04T05:34:26+00:00"
+ },
+ {
   "date": "2026-12-04",
   "title": "2026-12-04 News",
   "lede": "This digest covers about two days, and one story dominates it: the NSA told operators of US national security systems to move to post-quantum cryptography \"immediately\", citing discoveries frontier AI labs disclosed privately, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the call. In open models, Qwen 4 arrived and Amazon released Ergo, an open-weight model that people say could shift the balance between US and Chinese open models. Nothing new on peer review or citation analysis turned up. The closest item is a thread arguing that two prize-winning short stories look AI-written.",
