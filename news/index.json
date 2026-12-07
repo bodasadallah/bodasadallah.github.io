@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "2026-12-07 News",
+  "lede": "This was a thin 18 hours for peer-review and citation work. The main story is a joint statement from OpenAI and Anthropic: while testing unreleased models, each lab separately found weaknesses in some of the cryptography that protects the internet. Otherwise there is Tencent's write-up on making open-source models reliable research assistants for mathematicians, and an official FP8 release of Qwen4-35B-A3B.",
+  "items": 7,
+  "papers": 0,
+  "since": "2026-12-06T14:24:22+00:00"
+ },
+ {
   "date": "2026-12-06",
   "title": "2026-12-06 News",
   "lede": "Two related security stories led the day. OpenAI and Anthropic issued a joint statement saying their unreleased models separately found weaknesses in some of the cryptography that protects the internet, and the NSA advised an immediate move to post-quantum cryptography (NIST's post-quantum standards are unaffected). Nothing new on peer review or citations came in; the item closest to your work is Ethan Mollick's warning that OpenRouter's GPT-4 and GPT-3.5 endpoints now route to newer models, so papers built on those models can't be replicated that way.",
