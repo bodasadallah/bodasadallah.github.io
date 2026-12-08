@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "2026-12-08 News",
+  "lede": "This was a quiet 25 hours for peer review and citation work, with NeurIPS 2026 under way in Sydney. Latent Space's field report says the conference received 30,709 main-track submissions, 42% more than last year. The NeurIPS Program Committee is collecting questions for its town hall on Thursday, a good chance to ask about how reviewing is handled at that size.",
+  "items": 6,
+  "papers": 3,
+  "since": "2026-12-07T07:58:00+00:00"
+ },
+ {
   "date": "2026-12-07",
   "title": "2026-12-07 News",
   "lede": "This was a thin 18 hours for peer-review and citation work. The main story is a joint statement from OpenAI and Anthropic: while testing unreleased models, each lab separately found weaknesses in some of the cryptography that protects the internet. Otherwise there is Tencent's write-up on making open-source models reliable research assistants for mathematicians, and an official FP8 release of Qwen4-35B-A3B.",
