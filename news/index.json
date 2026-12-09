@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "2026-12-09 News",
+  "lede": "This digest covers about a day. Two stories lead it. Ai2 released SPECTER3, embedding models for scientific papers and patents, along with SPECTER-Bench, a benchmark for scientific retrieval; this is directly useful for citation recommendation and literature work. Separately, Alpöge claims proofs of abc, Vojta and other major number-theory conjectures obtained \"heavily using Claude\"; the claims are unverified and drew a heated Hacker News thread. Also in this period: Google's Nano Banana 3, Anthropic's new ban on using Claude to break cryptography, and the NeurIPS 2026 best papers.",
+  "items": 18,
+  "papers": 8,
+  "since": "2026-12-08T09:11:29+00:00"
+ },
+ {
   "date": "2026-12-08",
   "title": "2026-12-08 News",
   "lede": "This was a quiet 25 hours for peer review and citation work, with NeurIPS 2026 under way in Sydney. Latent Space's field report says the conference received 30,709 main-track submissions, 42% more than last year. The NeurIPS Program Committee is collecting questions for its town hall on Thursday, a good chance to ask about how reviewing is handled at that size.",
