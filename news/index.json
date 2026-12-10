@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "2026-12-10 News",
+  "lede": "This digest covers about 15 hours, plus a few older items that were still drawing attention. The most relevant one for you is ICML's blog post on its 2026 experiment, where reviewers worked under either a conservative or a permissive policy on LLM use and the conference reports what the data showed. Also notable: TACL's Ehud Reiter says the journal may desk-reject 80% of new submissions this round, many of them low-quality and often LLM-generated, and Ai2 released SPECTER3, a family of embedding models for scientific papers and patents.",
+  "items": 11,
+  "papers": 0,
+  "since": "2026-12-09T08:39:15+00:00"
+ },
+ {
   "date": "2026-12-09",
   "title": "2026-12-09 News",
   "lede": "This digest covers about a day. Two stories lead it. Ai2 released SPECTER3, embedding models for scientific papers and patents, along with SPECTER-Bench, a benchmark for scientific retrieval; this is directly useful for citation recommendation and literature work. Separately, Alpöge claims proofs of abc, Vojta and other major number-theory conjectures obtained \"heavily using Claude\"; the claims are unverified and drew a heated Hacker News thread. Also in this period: Google's Nano Banana 3, Anthropic's new ban on using Claude to break cryptography, and the NeurIPS 2026 best papers.",
