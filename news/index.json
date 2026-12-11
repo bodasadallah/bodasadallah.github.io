@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "2026-12-11 News",
+  "lede": "A quiet day for peer review and citation work, covering about 24 hours plus a few older items still gathering attention. The item closest to your research is Mark Riedl's report from his area-chair seat: he is reading AI-generated reviews of AI-generated papers, and his human-written meta-review may be the only time a person reads the paper. The biggest outside story is reporting that the NSA is weighing limits on AI-powered cryptography work. Anthropic separately argues that pretraining data plays a large role in model misalignment.",
+  "items": 16,
+  "papers": 2,
+  "since": "2026-12-10T00:05:25+00:00"
+ },
+ {
   "date": "2026-12-10",
   "title": "2026-12-10 News",
   "lede": "This digest covers about 15 hours, plus a few older items that were still drawing attention. The most relevant one for you is ICML's blog post on its 2026 experiment, where reviewers worked under either a conservative or a permissive policy on LLM use and the conference reports what the data showed. Also notable: TACL's Ehud Reiter says the journal may desk-reject 80% of new submissions this round, many of them low-quality and often LLM-generated, and Ai2 released SPECTER3, a family of embedding models for scientific papers and patents.",
