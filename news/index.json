@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "2026-12-12 News",
+  "lede": "A frontier model release and a policy fight over open-weight models dominated the past day. OpenAI released GPT-6.3 Astra, which it calls its new flagship model for the hardest work; early testers say it is much easier to steer than GPT-6.2. The most-discussed story on Hacker News was a post saying Anthropic's Dario Amodei wants to destroy open LLMs through the TRACE Act, part of a wave of worry about rules aimed at open-weight models. Nothing turned up directly on peer review or citation analysis.",
+  "items": 14,
+  "papers": 1,
+  "since": "2026-12-11T00:18:16+00:00"
+ },
+ {
   "date": "2026-12-11",
   "title": "2026-12-11 News",
   "lede": "A quiet day for peer review and citation work, covering about 24 hours plus a few older items still gathering attention. The item closest to your research is Mark Riedl's report from his area-chair seat: he is reading AI-generated reviews of AI-generated papers, and his human-written meta-review may be the only time a person reads the paper. The biggest outside story is reporting that the NSA is weighing limits on AI-powered cryptography work. Anthropic separately argues that pretraining data plays a large role in model misalignment.",
