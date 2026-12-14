@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "2026-12-14 News",
+  "lede": "Light day, about 25 hours, with a few older items. OpenAI released GPT-6.3 Astra; Latent Space says it is about three times cheaper per task and adds native audio and video and a 'Persistent Mode' for long-running work. Separately, a PDF titled 'The abc conjecture' appeared in OpenAI's public math repository and drew 617 points on Hacker News. The items don't say what it claims or whether anyone has checked it. Nothing new turned up on peer review or citation analysis.",
+  "items": 6,
+  "papers": 0,
+  "since": "2026-12-13T00:13:31+00:00"
+ },
+ {
   "date": "2026-12-13",
   "title": "2026-12-13 News",
   "lede": "This digest covers about a day, plus a few older items that were still drawing attention. OpenAI released GPT-6.3 Astra. Artificial Analysis ranks it second, one point behind Claude Fable 5.2, at a much lower cost per task. The TRACE Act, a US bill, would make people who download some open-weight models give their identity. For your own work, the most relevant items are a blog post finding that AI research agents quietly filter data in more than half of runs, a gzip-based AI-text detector, and Ehud Reiter's idea of holding back TACL desk-rejection notices so other venues get fewer weak submissions.",
