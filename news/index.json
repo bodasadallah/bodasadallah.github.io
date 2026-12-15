@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "2026-12-15 News",
+  "lede": "This digest covers about a day. Nothing new on peer review or citation analysis came in. The biggest story is DeepSeek's release of DeepSeek-V4.1-Flash-1214: it reached nearly 1,900 points on Hacker News and more than 2,000 likes on Hugging Face. OpenAI also released Skydive, a tool that lets ChatGPT operate a Mac, and said in a post that it will not pursue full recursive self-improvement.",
+  "items": 10,
+  "papers": 2,
+  "since": "2026-12-14T00:53:58+00:00"
+ },
+ {
   "date": "2026-12-14",
   "title": "2026-12-14 News",
   "lede": "Light day, about 25 hours, with a few older items. OpenAI released GPT-6.3 Astra; Latent Space says it is about three times cheaper per task and adds native audio and video and a 'Persistent Mode' for long-running work. Separately, a PDF titled 'The abc conjecture' appeared in OpenAI's public math repository and drew 617 points on Hacker News. The items don't say what it claims or whether anyone has checked it. Nothing new turned up on peer review or citation analysis.",
