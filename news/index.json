@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "2026-12-16 News",
+  "lede": "This digest covers about a day and has little that touches peer review or citations directly. The one venue item is ICML 2027's announcement that each submission will cost $20, paid straight to OpenReview under the platform's new requirement. Also worth a look: Google, DeepMind and MIT FutureTech's new data on how scientists use AI, and DeepSeek's V4.1-Flash release, which is drawing a lot of attention.",
+  "items": 7,
+  "papers": 3,
+  "since": "2026-12-15T01:43:07+00:00"
+ },
+ {
   "date": "2026-12-15",
   "title": "2026-12-15 News",
   "lede": "This digest covers about a day. Nothing new on peer review or citation analysis came in. The biggest story is DeepSeek's release of DeepSeek-V4.1-Flash-1214: it reached nearly 1,900 points on Hacker News and more than 2,000 likes on Hugging Face. OpenAI also released Skydive, a tool that lets ChatGPT operate a Mac, and said in a post that it will not pursue full recursive self-improvement.",
