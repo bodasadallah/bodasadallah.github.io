@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-17",
+  "title": "2026-12-17 News",
+  "lede": "This covers about 29 hours, from 16 to 17 December. The item closest to your work is ICML 2027's decision to charge $20 per submission, paid straight to OpenReview under a new OpenReview requirement. Close behind is \"The end of Anna's Archive\" (2,768 points on Hacker News), about the shadow library many researchers use to reach papers. Google had a busy day of releases, led by Gemini Titanium for cyber defense and Gemini Decision 2, and a 1,346-point Hacker News thread pushed back against people passing on raw Claude output.",
+  "items": 17,
+  "papers": 3,
+  "since": "2026-12-16T01:08:58+00:00"
+ },
+ {
   "date": "2026-12-16",
   "title": "2026-12-16 News",
   "lede": "This digest covers about a day and has little that touches peer review or citations directly. The one venue item is ICML 2027's announcement that each submission will cost $20, paid straight to OpenReview under the platform's new requirement. Also worth a look: Google, DeepMind and MIT FutureTech's new data on how scientists use AI, and DeepSeek's V4.1-Flash release, which is drawing a lot of attention.",
