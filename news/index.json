@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-18",
+  "title": "2026-12-18 News",
+  "lede": "This digest covers about 29 hours, from 17 to 18 December. The item closest to your work is Anthropic's Claude Conjectures. Claude agents produced about 2.3 million biology research leads, and the funnel down to 270 curated conjectures is in effect a large AI-to-human screening pipeline. Anthropic is offering up to $100M to test them, but it has not reported an overall success rate. Elsewhere, Mistral 5 Nano and Flash had the most traction of any AI story on Hacker News, and Google launched a fund to help scientists validate AI-generated ideas.",
+  "items": 14,
+  "papers": 7,
+  "since": "2026-12-17T06:11:41+00:00"
+ },
+ {
   "date": "2026-12-17",
   "title": "2026-12-17 News",
   "lede": "This covers about 29 hours, from 16 to 17 December. The item closest to your work is ICML 2027's decision to charge $20 per submission, paid straight to OpenReview under a new OpenReview requirement. Close behind is \"The end of Anna's Archive\" (2,768 points on Hacker News), about the shadow library many researchers use to reach papers. Google had a busy day of releases, led by Gemini Titanium for cyber defense and Gemini Decision 2, and a 1,346-point Hacker News thread pushed back against people passing on raw Claude output.",
