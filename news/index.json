@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "2026-12-20 News",
+  "lede": "This covers roughly the last day, and one story dominates it: Anthropic says it will block pretraining research on its next Opus model and deliberately slow how fast Claude gets better at LLM research and development. The backlash is loud. Hacker News threads, a \"no Claude\" licence and Nathan Lambert's Interconnects essay all argue that the policy hurts open science, and users report that Opus 5.5 refuses biology-adjacent code. Nothing appeared on peer review or citation analysis, so the rest is a few open-weight releases and one lecture.",
+  "items": 10,
+  "papers": 0,
+  "since": "2026-12-19T10:45:37+00:00"
+ },
+ {
   "date": "2026-12-19",
   "title": "2026-12-19 News",
   "lede": "The past day's biggest story for peer-review research is COLM 2027's proposal to cap submissions entering review at 3,000. Authors of COLM 2025 and 2026 accepted papers would get 2,000 slots, and the other 1,000 would be drawn at random. Releases dominated otherwise: Google's small, fast Gemini Helium, OpenAI's GPT-Live-1.2 with full-duplex video, and Meta's open 30B Muse Glimmer 1.5. Two Hacker News stories about the shadow library Anna's Archive each passed a thousand points.",
