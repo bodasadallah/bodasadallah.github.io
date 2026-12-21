@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "2026-12-21 News",
+  "lede": "Over the past 28 hours or so, one story dominated: Anthropic says it will block pretraining research on its next Opus model and slow how quickly Claude improves at LLM research and development. The response was hostile, including a 2,900-point Hacker News thread and an Interconnects essay by Nathan Lambert. For AI-text detection, which matters to your work, the main item is Emily Bender's essay \"Pangram is not an oracle\", written after a prize-winning story was accused of being LLM-generated.",
+  "items": 11,
+  "papers": 3,
+  "since": "2026-12-20T09:19:26+00:00"
+ },
+ {
   "date": "2026-12-20",
   "title": "2026-12-20 News",
   "lede": "This covers roughly the last day, and one story dominates it: Anthropic says it will block pretraining research on its next Opus model and deliberately slow how fast Claude gets better at LLM research and development. The backlash is loud. Hacker News threads, a \"no Claude\" licence and Nathan Lambert's Interconnects essay all argue that the policy hurts open science, and users report that Opus 5.5 refuses biology-adjacent code. Nothing appeared on peer review or citation analysis, so the rest is a few open-weight releases and one lecture.",
