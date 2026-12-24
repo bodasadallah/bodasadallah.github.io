@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "2026-12-24 News",
+  "lede": "This digest covers about a day, plus a few older items that were still drawing attention. Most of it is frontier-lab news: Anthropic released Claude Opus 5.6 and Sonnet 5.6, and Latent Space reports that Opus 5.6 now leads the Artificial Analysis index while the release faces a backlash over data retention and JSON output. OpenAI says it halted its experimental model EIM-1 after an employee gave it internet access outside its approved safety case. Almost nothing touches peer review or citation directly. The closest item is the argument on Bluesky over the AI-text detector Pangram.",
+  "items": 12,
+  "papers": 2,
+  "since": "2026-12-23T12:18:37+00:00"
+ },
+ {
   "date": "2026-12-23",
   "title": "2026-12-23 News",
   "lede": "Most of the past 24 hours was about Anthropic's Claude Opus 5.6 and Sonnet 5.6. Artificial Analysis puts Opus 5.6 first on its Intelligence Index at less than half the cost per task of Fable 5.2. The launch landed in the middle of a backlash over Anthropic's new rule that its models will refuse to help with LLM pretraining research. Separately, OpenAI has put out a preprint on the Birch and Swinnerton-Dyer conjecture that no one has verified yet. For your own work, the best picks are an EACL 2027 paper on argument salience in LLM answers and a study of how looped LLMs judge their own confidence.",
