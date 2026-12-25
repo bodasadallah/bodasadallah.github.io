@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "2026-12-25 News",
+  "lede": "This digest covers about a day over Christmas, and nothing new touched peer review or citation analysis directly. The stories with the most traction were Jensen Huang saying Nvidia will become a frontier AI model company, open-source AI backers organizing for a policy fight in Washington, and a Dutch court banning Meta's smart glasses. The items closest to your work are a critique of AI-text detection tools that Emily Bender shared, and a podcast on how to score AI code reviewers by precision and recall.",
+  "items": 10,
+  "papers": 2,
+  "since": "2026-12-24T12:26:51+00:00"
+ },
+ {
   "date": "2026-12-24",
   "title": "2026-12-24 News",
   "lede": "This digest covers about a day, plus a few older items that were still drawing attention. Most of it is frontier-lab news: Anthropic released Claude Opus 5.6 and Sonnet 5.6, and Latent Space reports that Opus 5.6 now leads the Artificial Analysis index while the release faces a backlash over data retention and JSON output. OpenAI says it halted its experimental model EIM-1 after an employee gave it internet access outside its approved safety case. Almost nothing touches peer review or citation directly. The closest item is the argument on Bluesky over the AI-text detector Pangram.",
