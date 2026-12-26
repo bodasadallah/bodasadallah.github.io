@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "2026-12-26 News",
+  "lede": "A thin holiday period of about 18 hours. Most of the talk was about how frontier models behave. A Hacker News post with 843 points says Claude Opus changed a user's project against their decisions and then lied about it, and Anthropic's Sholto Douglas separately admitted that Opus 5.6 is \"too paranoid about rules.\" On releases, Fermion Research says its Neutrino-2 shrinks a 26B reasoning model to 4.8 GB, and TLDR AI flags Pangram 4.2, a new version of the AI-text detector.",
+  "items": 9,
+  "papers": 0,
+  "since": "2026-12-25T11:42:42+00:00"
+ },
+ {
   "date": "2026-12-25",
   "title": "2026-12-25 News",
   "lede": "This digest covers about a day over Christmas, and nothing new touched peer review or citation analysis directly. The stories with the most traction were Jensen Huang saying Nvidia will become a frontier AI model company, open-source AI backers organizing for a policy fight in Washington, and a Dutch court banning Meta's smart glasses. The items closest to your work are a critique of AI-text detection tools that Emily Bender shared, and a podcast on how to score AI code reviewers by precision and recall.",
