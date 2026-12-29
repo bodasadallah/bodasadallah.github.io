@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "2026-12-29 News",
+  "lede": "This digest covers about a day, from 28 to 29 December, and the news is mostly about Anthropic. A Hacker News thread with nearly 2,000 points accuses Anthropic of taking researchers' work and banning their accounts. It is part of a wider '#DeClaude' backlash that Latent Space says has pushed developer sentiment toward the company to a new low, even as its market value passes $2 trillion. The item closest to your own work is ICML's post encouraging pre-registration as a guard against p-hacking.",
+  "items": 3,
+  "papers": 2,
+  "since": "2026-12-28T09:33:43+00:00"
+ },
+ {
   "date": "2026-12-28",
   "title": "2026-12-28 News",
   "lede": "A quiet holiday stretch of about a day, with nothing new on peer review, citation analysis or scientific writing. The stories getting the most attention are two Hacker News threads. One, unverified, says an Anthropic engineer confirmed a trojan in Claude Desktop. The other is Josh Strange's essay on how AI is \"pulling up the ladder\" in technology.",
