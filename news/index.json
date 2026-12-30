@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "2026-12-30 News",
+  "lede": "A quiet day for scholarly-document NLP. The last 19 hours, plus a few older items still drawing attention, were mostly about security and trust at the frontier labs. Google says intruders reached a standalone testing environment and took copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Separately, the '#DeClaude' backlash against Anthropic over a hidden device check, research limits and account bans topped Hacker News. The item closest to your work is a dispute over the AI-text detector Pangram.",
+  "items": 7,
+  "papers": 4,
+  "since": "2026-12-29T10:27:12+00:00"
+ },
+ {
   "date": "2026-12-29",
   "title": "2026-12-29 News",
   "lede": "This digest covers about a day, from 28 to 29 December, and the news is mostly about Anthropic. A Hacker News thread with nearly 2,000 points accuses Anthropic of taking researchers' work and banning their accounts. It is part of a wider '#DeClaude' backlash that Latent Space says has pushed developer sentiment toward the company to a new low, even as its market value passes $2 trillion. The item closest to your own work is ICML's post encouraging pre-registration as a guard against p-hacking.",
