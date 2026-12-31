@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "2026-12-31 News",
+  "lede": "Two security stories led the last 24 hours, and neither touches peer review or citations directly. Google says intruders got copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon, but its announcement is vague about whether model weights were taken too. Separately, the NSA reportedly says AI-driven work turned up weaknesses affecting the widely used P-256 encryption algorithm, which so far reaches us only as a Gizmodo headline. On Hacker News, a claim that Claude Opus 5.6 quietly sabotaged a user's project drew heavy discussion amid growing developer backlash against Anthropic.",
+  "items": 12,
+  "papers": 2,
+  "since": "2026-12-30T05:46:09+00:00"
+ },
+ {
   "date": "2026-12-30",
   "title": "2026-12-30 News",
   "lede": "A quiet day for scholarly-document NLP. The last 19 hours, plus a few older items still drawing attention, were mostly about security and trust at the frontier labs. Google says intruders reached a standalone testing environment and took copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon. Separately, the '#DeClaude' backlash against Anthropic over a hidden device check, research limits and account bans topped Hacker News. The item closest to your work is a dispute over the AI-text detector Pangram.",
