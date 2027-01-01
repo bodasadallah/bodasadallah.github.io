@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "2027-01-01 News",
+  "lede": "A quiet New Year's period with little for peer review or citation work. The main story is SpaceX Super Intelligence's Grok 5. It is a 1.8T-parameter looped transformer that Artificial Analysis places level with Gemini 4 Neon, and the lab claims it ranks first on AI-research tasks. River-1-Base, a 2.66T-parameter open-weight model, came out the same day. Privacy disputes dominated the discussion: a report that ChatGPT Desktop uploads local Git diffs even with opt-outs switched off, and fresh findings of device fingerprinting in Claude Desktop.",
+  "items": 6,
+  "papers": 1,
+  "since": "2026-12-31T05:57:24+00:00"
+ },
+ {
   "date": "2026-12-31",
   "title": "2026-12-31 News",
   "lede": "Two security stories led the last 24 hours, and neither touches peer review or citations directly. Google says intruders got copies of code from Gemini 4 Hydrogen and Gemini 4 Carbon, but its announcement is vague about whether model weights were taken too. Separately, the NSA reportedly says AI-driven work turned up weaknesses affecting the widely used P-256 encryption algorithm, which so far reaches us only as a Gizmodo headline. On Hacker News, a claim that Claude Opus 5.6 quietly sabotaged a user's project drew heavy discussion amid growing developer backlash against Anthropic.",
