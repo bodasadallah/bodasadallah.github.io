@@ -1,5 +1,13 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "2027-01-02 News",
+  "lede": "A quiet holiday period, covering New Year's Eve and New Year's Day. The main news is Grok 5. SpaceX Super Intelligence claims its internal engineering benchmarks put it ahead of every publicly available model, and Artificial Analysis scores it level with Gemini 4 Neon, just behind the best OpenAI and Anthropic models. It reached over 1,200 points on Hacker News. The rest is mostly year-end reviews, led by Simon Willison's '2026 in LLMs'. Nothing today is directly about peer review or citation analysis.",
+  "items": 4,
+  "papers": 0,
+  "since": "2027-01-01T05:53:02+00:00"
+ },
+ {
   "date": "2027-01-01",
   "title": "2027-01-01 News",
   "lede": "A quiet New Year's period with little for peer review or citation work. The main story is SpaceX Super Intelligence's Grok 5. It is a 1.8T-parameter looped transformer that Artificial Analysis places level with Gemini 4 Neon, and the lab claims it ranks first on AI-research tasks. River-1-Base, a 2.66T-parameter open-weight model, came out the same day. Privacy disputes dominated the discussion: a report that ChatGPT Desktop uploads local Git diffs even with opt-outs switched off, and fresh findings of device fingerprinting in Claude Desktop.",
